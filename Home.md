@@ -1,1 +1,8 @@
-Welcome to the mukioplayerplusupdate wiki!
+欢迎使用MukioPlayerPlus。
+
+##目录
+* [[如何编译]]
+* [[简易使用教程]]
+* 高级使用教程
+  * [[视频源选择]]
+  * [[实时弹幕]]
